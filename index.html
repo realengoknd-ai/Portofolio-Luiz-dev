@@ -1,0 +1,156 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Luiz</title>
+    <style>
+        /* ===== Tipografia e Cores ===== */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ===== Container Principal ===== */
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        /* ===== Header ===== */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #0d6efd;
+        }
+
+        header h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: #555;
+            margin-top: 10px;
+        }
+
+        /* ===== Sections ===== */
+        section {
+            margin-bottom: 50px;
+        }
+
+        section h3 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #0d6efd;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        p {
+            font-size: 1rem;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            padding-left: 1.2em;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #0d6efd;
+        }
+
+        /* ===== Contato ===== */
+        .contact a {
+            display: inline-block;
+            margin-right: 20px;
+            font-weight: 500;
+        }
+
+        /* ===== Responsivo ===== */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+            header h2 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- ===== Header ===== -->
+        <header>
+            <h1>Luiz</h1>
+            <h2>Desenvolvedor | Programador | 2 anos de experiência</h2>
+        </header>
+
+        <!-- ===== Sobre Mim ===== -->
+        <section>
+            <h3>Sobre Mim</h3>
+            <p>Sou um desenvolvedor dedicado à criação de sites modernos e funcionais. Com 2 anos de experiência, busco soluções elegantes e minimalistas que aliam design limpo e usabilidade eficiente.</p>
+            <p>Meu objetivo é transformar ideias em experiências digitais que encantam e entregam resultados reais.</p>
+        </section>
+
+        <!-- ===== Habilidades ===== -->
+        <section>
+            <h3>Habilidades</h3>
+            <ul>
+                <li>Desenvolvimento Front-end: HTML, CSS, JavaScript</li>
+                <li>Design Responsivo e Minimalista</li>
+                <li>Otimização de Performance</li>
+                <li>Experiência do Usuário (UX)</li>
+            </ul>
+        </section>
+
+        <!-- ===== Diferenciais ===== -->
+        <section>
+            <h3>Diferenciais</h3>
+            <ul>
+                <li>Sites limpos, modernos e funcionais</li>
+                <li>Experiência de 2 anos em projetos reais</li>
+                <li>Atenção aos detalhes e à performance</li>
+                <li>Comunicação clara e ágil</li>
+            </ul>
+        </section>
+
+        <!-- ===== Contato ===== -->
+        <section class="contact">
+            <h3>Contato</h3>
+            <p>Discord: hellomynameisrs
+            <p>Localização: Rio de Janeiro, RJ, Brasil</p>
+        </section>
+    </div>
+</body>
+</html>
